@@ -1,0 +1,137 @@
+/* ===================================================
+   BOOK TRACKER - Custom Stylesheet
+   ใช้ร่วมกับ Bootstrap 5 เพื่อปรับแต่งความสวยงามเพิ่มเติม
+   =================================================== */
+
+/* ตั้งค่าฟอนต์หลักของทั้งเว็บเป็น Prompt เพื่อรองรับภาษาไทย */
+body {
+  font-family: 'Prompt', sans-serif;
+  background: #f4f6fb;
+  color: #333;
+}
+
+/* ===================== Navbar ===================== */
+.app-navbar {
+  background: linear-gradient(135deg, #4e54c8, #8f94fb);
+}
+
+.app-modal-header {
+  background: linear-gradient(135deg, #4e54c8, #8f94fb);
+  color: #fff;
+}
+
+/* ===================== Loading Overlay ===================== */
+.loading-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+/* ===================== Summary / Stat Cards ===================== */
+.stat-card {
+  border: none;
+  border-radius: 16px;
+  color: #fff;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.stat-card .card-body {
+  position: relative;
+  padding: 1.25rem;
+}
+
+.stat-card h3 {
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+.stat-card p {
+  margin-bottom: 0;
+  opacity: 0.9;
+  font-size: 0.9rem;
+}
+
+.stat-icon {
+  font-size: 2rem;
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  opacity: 0.35;
+}
+
+/* สีเฉพาะของแต่ละสถานะ */
+.stat-total   { background: linear-gradient(135deg, #4e54c8, #8f94fb); }
+.stat-done    { background: linear-gradient(135deg, #11998e, #38ef7d); }
+.stat-reading { background: linear-gradient(135deg, #f7971e, #ffd200); color: #4a3400; }
+.stat-notyet  { background: linear-gradient(135deg, #757f9a, #d7dde8); color: #333; }
+
+/* ===================== Search Bar ===================== */
+.search-bar {
+  border-radius: 50px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.search-bar input:focus {
+  box-shadow: none;
+}
+
+/* ===================== Book Card ===================== */
+.book-card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 100%;
+}
+
+.book-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.book-card .card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.book-title {
+  font-weight: 600;
+  font-size: 1.05rem;
+  margin-bottom: 0.15rem;
+}
+
+.book-meta {
+  font-size: 0.85rem;
+  color: #777;
+  margin-bottom: 0.75rem;
+}
+
+/* Badge สถานะแต่ละแบบ */
+.badge-done    { background-color: #11998e; }
+.badge-reading { background-color: #ffb300; color: #4a3400; }
+.badge-notyet  { background-color: #9aa0ac; }
+
+.book-progress-label {
+  font-size: 0.8rem;
+  color: #555;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* ===================== Responsive ===================== */
+@media (max-width: 575.98px) {
+  .stat-icon { font-size: 1.5rem; }
+  .stat-card h3 { font-size: 1.5rem; }
+}
